@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AIMBOT PRO NTOM</title>
+<style>
+  :root{--accent:#aee7ff}
+  body {
+    margin: 0;
+    padding: 0;
+    background: #a4d4ff;
+    -webkit-font-smoothing:antialiased;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    overflow-x: hidden;
+  }
+
+  
+  .snow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .container {
+    width: 94%;
+    max-width: 720px;
+    margin: 24px auto 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    z-index: 3;
+  }
+
+  .box {
+    background: rgba(255,255,255,0.22);
+    border-radius: 20px;
+    padding: 16px;
+    backdrop-filter: blur(6px);
+    border: 3px solid rgba(255,255,255,0.95);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden; 
+    min-height:84px;
+  }
+
+  .left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    position: relative;
+    flex-grow: 1; /* Cho phép nó mở rộng nếu cần */
+    flex-shrink: 1;
+  }
+
+  
+  .main-img {
+    width: 72px; 
+    height: 72px;
+    background: linear-gradient(135deg,#ddd,#ccc);
+    border-radius: 12px;
+    flex-shrink: 0;
+    display:block;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08) inset;
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .title {
+    margin: 0;
+  }
+
+  
+  .slider-wrap {
+    width: 120px; 
+    margin-right: 12px; 
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+  }
+
+  
+  .slider-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff; /* Màu chữ trắng cho dễ nhìn trên nền xanh */
+    text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+    margin-bottom: 4px;
+    white-space: nowrap; /* không cho tên xuống dòng */
+  }
+
+  .slider { 
+    width: 100%; 
+    -webkit-appearance: none; 
+    height: 6px; 
+    background: rgba(255,255,255,0.55); 
+    border-radius: 6px; 
+    outline: none; 
+  }
+  .slider::-webkit-slider-thumb{ 
+    -webkit-appearance: none; 
+    width: 22px; 
+    height: 22px; 
+    background: white; 
+    border-radius: 50%; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+    cursor: pointer; 
+  }
+
+  
+  .toggle {
+    width: 56px;
+    height: 28px;
+    background: rgba(255,255,255,0.45);
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255,255,255,0.8);
+    margin-left: 8px;
+    flex-shrink: 0;
+  }
+  .toggle::after {
+    content: "";
+    width: 22px;
+    height: 22px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    transition: 0.26s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  .toggle.active::after{ left: 31px }
+
+  /* responsive */
+  @media (max-width:550px){
+    /* Đảm bảo tên slider hiển thị tốt trên mobile */
+    .slider-wrap{ 
+        width: auto; 
+        flex-grow: 1; 
+        margin-right: 8px;
+    }
+  }
+  @media (max-width:420px){
+      .container{ width:96% }
+  }
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<div class="container">
+  <div class="box">
+    <div class="left">
+      <div class="main-img" id="main0" style="background-image: url('https://i.postimg.cc/Mp9NhLNy/IMG-0550.png');"></div>
+      <div>
+        <h2 class="title">FFH4X MOD BUFF AIMLOCK🇻🇳</h2>
+        <div style="font-size:14px; opacity:0.9">NTDUNG X GARENA FREEFIRE©️</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="box menu-box">
+    <div class="left">
+      <div class="main-img" data-name="M1887" style="background-image: url('https://i.postimg.cc/4H790F2y/IMG-0551.jpg');" ></div>
+    </div>
+    
+    <div class="slider-wrap">
+        <div class="slider-name">M1887</div>
+        <input type="range" min="0" max="100" value="75" class="slider">
+    </div>
+    <div class="toggle active" role="switch" aria-checked="true"></div>
+  </div>
+
+  <div class="box menu-box">
+    <div class="left">
+      <div class="main-img" data-name="MP40" style="background-image: url('https://i.postimg.cc/bGrNLSBf/IMG-0553.jpg');"></div>
+    </div>
+    <div class="slider-wrap">
+        <div class="slider-name">MP40</div>
+        <input type="range" min="0" max="100" value="50" class="slider">
+    </div>
+    <div class="toggle active" role="switch" aria-checked="true"></div>
+  </div>
+
+  <div class="box menu-box">
+    <div class="left">
+      <div class="main-img" data-name="UMP" style="background-image: url('https://i.postimg.cc/bGrNLSBf/IMG-0553.jpg');"></div>
+    </div>
+    <div class="slider-wrap">
+        <div class="slider-name">UMP</div>
+        <input type="range" min="0" max="100" value="50" class="slider">
+    </div>
+    <div class="toggle active" role="switch" aria-checked="true"></div>
+  </div>
+
+  <div class="box menu-box">
+    <div class="left">
+      <div class="main-img" data-name="TÂM ẢO IP" style="background-image: url('https://i.postimg.cc/nV6D1cLs/IMG-0554.png');"></div>
+    </div>
+    <div class="slider-wrap">
+        <div class="slider-name">TÂM ẢO IPHONE</div>
+        <input type="range" min="0" max="100" value="50" class="slider">
+    </div>
+    <div class="toggle active" role="switch" aria-checked="true"></div>
+  </div>
+
+</div>
+
+<script>
+  
+  function snowEffect(){
+    const snow = document.getElementById("snow");
+    let html = "";
+    for(let i=0;i<80;i++){
+      const size = Math.random()*4+2;
+      const left = Math.random()*100;
+      const duration = Math.random()*6+6;
+      const delay = Math.random()*6;
+      html += `<div style="position:absolute; top:-10px; left:${left}%; width:${size}px; height:${size}px; background:white; border-radius:50%; opacity:0.85; animation: fall ${duration}s linear ${delay}s infinite;"></div>`;
+    }
+    snow.innerHTML = html;
+  }
+  snowEffect();
+  const style = document.createElement('style');
+  style.textContent = `@keyframes fall {0%{transform: translateY(0);}100%{transform: translateY(110vh);}}`;
+  document.head.appendChild(style);
+  document.querySelectorAll('.toggle').forEach(tg=>{
+    tg.addEventListener('click', ()=>{
+      tg.classList.toggle('active');
+      const checked = tg.classList.contains('active');
+      tg.setAttribute('aria-checked', checked);
+    });
+  });
+</script>
+</body>
+</html>
